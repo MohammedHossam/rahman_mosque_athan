@@ -1,0 +1,8 @@
+*.xapk
+*.apk
+*.ipa
+kewser_prayers_app/build/
+kewser_prayers_app/.dart_tool/
+kewser_prayers_app/ios/Pods/
+kewser_prayers_app/ios/.symlinks/
+kewser_prayers_app/android/.gradle/
